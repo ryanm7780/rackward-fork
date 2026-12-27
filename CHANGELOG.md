@@ -9,7 +9,7 @@ source carries; set it to the new number with the release's section.
 ## Unreleased
 
 - **UniFi: access points without a cable are joined to the one they are on.** A U6 Extender, or any access point with a wireless uplink, stood on the map by itself. It now has a
-  dotted line with the band and signal, and the warning about its `vwire` port is gone.
+  dotted line with the band and signal, and the warning about its `vwire` or `mld` port is gone.
 
 ## v1.24.0 — 2026-12-27
 
